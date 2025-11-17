@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com;">
+  <title>نظام إدارة المجوهرات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="root">
+    <div class="app-container">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo">
+            <span class="logo-icon">💎</span>
+            <h2 class="logo-text">نظام المجوهرات</h2>
+          </div>
+        </div>
+        
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item active">
+            <span class="nav-icon">🏠</span>
+            <span class="nav-text">الرئيسية</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">📦</span>
+            <span class="nav-text">المخزون</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">💰</span>
+            <span class="nav-text">المبيعات</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">🛒</span>
+            <span class="nav-text">المشتريات</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">👥</span>
+            <span class="nav-text">الحجوزات</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">🤝</span>
+            <span class="nav-text">القروض</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">💵</span>
+            <span class="nav-text">الخزينة</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">📝</span>
+            <span class="nav-text">المذكرات</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">📊</span>
+            <span class="nav-text">التقارير</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="nav-icon">⚙️</span>
+            <span class="nav-text">الإعدادات</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar">
+          <div class="top-bar-right">
+            <h1 class="page-title">لوحة التحكم</h1>
+          </div>
+          <div class="top-bar-left">
+            <div class="gold-price-display">
+              <span class="gold-label">سعر الذهب:</span>
+              <span class="gold-value">-- ج.م</span>
+            </div>
+            <div class="date-display">
+              <span id="current-date"></span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+          <!-- Stats Cards -->
+          <div class="stats-grid">
+            <div class="stat-card stat-primary">
+              <div class="stat-icon">💰</div>
+              <div class="stat-info">
+                <h3 class="stat-title">إجمالي المبيعات</h3>
+                <p class="stat-value">0 ج.م</p>
+                <span class="stat-label">اليوم</span>
+              </div>
+            </div>
+
+            <div class="stat-card stat-success">
+              <div class="stat-icon">📦</div>
+              <div class="stat-info">
+                <h3 class="stat-title">المخزون</h3>
+                <p class="stat-value">0</p>
+                <span class="stat-label">قطعة</span>
+              </div>
+            </div>
+
+            <div class="stat-card stat-warning">
+              <div class="stat-icon">👥</div>
+              <div class="stat-info">
+                <h3 class="stat-title">الحجوزات النشطة</h3>
+                <p class="stat-value">0</p>
+                <span class="stat-label">حجز</span>
+              </div>
+            </div>
+
+            <div class="stat-card stat-info">
+              <div class="stat-icon">💵</div>
+              <div class="stat-info">
+                <h3 class="stat-title">رصيد الخزينة</h3>
+                <p class="stat-value">0 ج.م</p>
+                <span class="stat-label">متاح</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+          <div class="section">
+            <h2 class="section-title">إجراءات سريعة</h2>
+            <div class="quick-actions">
+              <button class="action-btn action-primary">
+                <span class="action-icon">➕</span>
+                <span class="action-text">إضافة قطعة جديدة</span>
+              </button>
+              <button class="action-btn action-success">
+                <span class="action-icon">💰</span>
+                <span class="action-text">تسجيل مبيعات</span>
+              </button>
+              <button class="action-btn action-warning">
+                <span class="action-icon">🛒</span>
+                <span class="action-text">تسجيل مشتريات</span>
+              </button>
+              <button class="action-btn action-info">
+                <span class="action-icon">👤</span>
+                <span class="action-text">حجز جديد</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Recent Activity -->
+          <div class="section">
+            <h2 class="section-title">النشاط الأخير</h2>
+            <div class="activity-card">
+              <div class="empty-state">
+                <span class="empty-icon">📋</span>
+                <p class="empty-text">لا توجد عمليات حديثة</p>
+                <p class="empty-subtext">ابدأ بإضافة قطع المجوهرات أو تسجيل المعاملات</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    // Test API availability
+    if (window.api) {
+      console.log('✓ API successfully exposed to renderer process');
+      console.log('Available APIs:', Object.keys(window.api));
+    } else {
+      console.error('✗ API not available - preload script may have failed');
+    }
+
+    // Update current date
+    function updateDate() {
+      const dateElement = document.getElementById('current-date');
+      const now = new Date();
+      const options = { 
+        weekday: 'long', 
+        year: 'numeric', 
+        month: 'long', 
+        day: 'numeric' 
+      };
+      dateElement.textContent = now.toLocaleDateString('ar-EG', options);
+    }
+    
+    updateDate();
+    setInterval(updateDate, 60000); // Update every minute
+  </script>
+</body>
+</html>
